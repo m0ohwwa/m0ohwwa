@@ -39,3 +39,97 @@ I am seeking a **Junior Web Developer** position where I can contribute to real-
 **Currently Focused On:**
 - Frontend Web Development
 - Backend Web Development
+- Full-Stack Web Development
+- RESTful API Development
+- Database Design & Management
+- Responsive Web Design
+
+**Career Goal:**
+- Become a Professional Full-Stack Web Developer.
+
+---
+
+## Tech Stack
+
+<div align="center">
+
+### Programming Languages
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,java,python,php"/>
+
+### Frontend Development
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,angular,bootstrap,tailwind"/>
+
+### Backend Development
+
+<img src="https://skillicons.dev/icons?i=spring,nodejs,express,flask,django,laravel,dotnet"/>
+
+### Database
+
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,firebase"/>
+
+### Tools & Technologies
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker,linux"/>
+
+</div>
+
+---
+
+## Featured Projects
+
+| Project | Description | Technologies |
+|---|---|---|
+| Personal Portfolio Website | Responsive personal website showcasing my skills, projects, and experience. | HTML, CSS, JavaScript |
+| E-Commerce Website | Online shopping platform with product listings and management features. | React, Spring Boot, MySQL |
+| Product Management System | CRUD web application for managing products and inventory. | Python, Flask, MySQL |
+| RESTful API Application | Backend API with database integration and CRUD operations. | Java, Spring Boot, MySQL |
+
+---
+
+## Education
+
+**SETEC Institute**
+
+Bachelor of **Management Information System**
+
+Graduation: **2026**
+
+---
+
+## GitHub Activity
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=m0ohwwa&theme=tokyo-night&hide_border=true"/>
+
+</div>
+
+---
+
+## Contact Me
+
+<div align="center">
+
+<a href="mailto:sovannita188780@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://github.com/m0ohwwa">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+> *"Great websites are built with creativity, clean code, and continuous learning."*
+
+**Thanks for visiting my profile!** 😊
+
+</div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&color=0:2563EB,100:0EA5E9"/>
