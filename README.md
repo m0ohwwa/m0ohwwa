@@ -28,17 +28,15 @@ I am seeking a **Junior Web Developer** position where I can contribute to real-
 
 ---
 
-## About Me
+## personal information 
 
 - **Name:** Touch Sovannita
 - **Location:** Phnom Penh, Cambodia 🇰🇭
 - **Education:** SETEC Institute
 - **Major:** Bachelor of Management Information System
-- **Graduation:** 2026
+- **Graduation:** 2027
 
 **Currently Focused On:**
-- Frontend Web Development
-- Backend Web Development
 - Full-Stack Web Development
 - RESTful API Development
 - Database Design & Management
