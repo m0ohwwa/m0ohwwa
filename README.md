@@ -14,7 +14,7 @@
 
 ---
 
-## About Me
+## Summary
 
 I'm **SOVANNITA**, an aspiring **Web Developer** from Cambodia who enjoys building modern websites and web applications that solve real-world problems.
 
