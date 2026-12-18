@@ -75,17 +75,6 @@ I am seeking a **Junior Web Developer** position where I can contribute to real-
 
 ---
 
-## Featured Projects
-
-| Project | Description | Technologies |
-|---|---|---|
-| Personal Portfolio Website | Responsive personal website showcasing my skills, projects, and experience. | HTML, CSS, JavaScript |
-| E-Commerce Website | Online shopping platform with product listings and management features. | React, Spring Boot, MySQL |
-| Product Management System | CRUD web application for managing products and inventory. | Python, Flask, MySQL |
-| RESTful API Application | Backend API with database integration and CRUD operations. | Java, Spring Boot, MySQL |
-
----
-
 ## Education
 
 **SETEC Institute**
@@ -96,15 +85,6 @@ Graduation: **2026**
 
 ---
 
-## GitHub Activity
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=m0ohwwa&theme=tokyo-night&hide_border=true"/>
-
-</div>
-
----
 
 ## Contact Me
 
