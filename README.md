@@ -16,15 +16,7 @@
 
 ## Summary
 
-I'm **SOVANNITA**, an aspiring **Web Developer** from Cambodia who enjoys building modern websites and web applications that solve real-world problems.
-
-I am passionate about creating responsive user interfaces, developing powerful backend systems, designing databases, and building RESTful APIs. I enjoy transforming ideas into functional digital experiences through clean, maintainable, and efficient code.
-
-My main interests include Frontend Development, Backend Development, Full-Stack Web Development, Database Management, and Web Application Security.
-
-I continuously explore new technologies, improve my programming skills, and work on projects to become a better developer.
-
-I am seeking a **Junior Web Developer** position where I can contribute to real-world projects, collaborate with experienced developers, and continue growing as a software engineer.
+I'm **SOVANNITA**, an aspiring **Web Developer** from Cambodia who enjoys building modern websites and web applications that solve real-world problems. I am passionate about creating responsive user interfaces, developing powerful backend systems, designing databases, and building RESTful APIs. I enjoy transforming ideas into functional digital experiences through clean, maintainable, and efficient code. My main interests include Frontend Development, Backend Development, Full-Stack Web Development, Database Management, and Web Application Security.I continuously explore new technologies, improve my programming skills, and work on projects to become a better developer.
 
 ---
 
