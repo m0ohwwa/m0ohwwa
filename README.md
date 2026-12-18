@@ -90,14 +90,3 @@ Graduation: **2026**
 
 </div>
 
----
-
-<div align="center">
-
-> *"Great websites are built with creativity, clean code, and continuous learning."*
-
-**Thanks for visiting my profile!** 😊
-
-</div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&color=0:2563EB,100:0EA5E9"/>
