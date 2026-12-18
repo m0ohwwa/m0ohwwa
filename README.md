@@ -1,5 +1,3 @@
- <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0EA5E9,100:2563EB&text=Touch%20Sovannita&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
-
 <div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=30&duration=3500&pause=1000&color=58A6FF&center=true&vCenter=true&width=900&lines=Hi+%F0%9F%91%8B+I'm+Sovannita;Frontend+Web+Developer;Backend+Web+Developer;Full-Stack+Web+Developer;Building+Modern+Web+Applications;Turning+Ideas+Into+Digital+Experiences" />
